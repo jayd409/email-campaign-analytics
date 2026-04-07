@@ -1,0 +1,28 @@
+{
+  "project_name": "Email Campaign Analytics",
+  "num_campaigns": 50,
+  "mailchimp_benchmarks": {
+    "welcome": {
+      "open_rate": 0.686,
+      "click_rate": 0.12
+    },
+    "abandoned_cart": {
+      "open_rate": 0.405,
+      "click_rate": 0.15
+    },
+    "promotional": {
+      "open_rate": 0.25,
+      "click_rate": 0.08
+    },
+    "newsletter": {
+      "open_rate": 0.20,
+      "click_rate": 0.03
+    }
+  },
+  "performance_thresholds": {
+    "good_open_rate": 0.30,
+    "excellent_open_rate": 0.45,
+    "good_click_rate": 0.10,
+    "excellent_click_rate": 0.20
+  }
+}
