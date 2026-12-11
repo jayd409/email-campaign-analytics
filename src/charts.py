@@ -92,7 +92,7 @@ def build_dashboard(df):
         ('Total Campaigns', len(df)),
         ('Avg Open Rate', f"{df['open_rate'].mean()*100:.1f}%"),
         ('Total Revenue', f"${df['revenue_generated'].sum():,.0f}"),
-        ('Best Campaign', top_campaigns.iloc[0]['name']),
+        ('Top Campaign by Revenue', top_campaigns.iloc[0]['name'].replace('_', ' · ')),
     ]
 
     save_html(charts, 'Email Campaign Analytics Dashboard', kpis,

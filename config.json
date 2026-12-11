@@ -1,6 +1,6 @@
 {
   "project_name": "Email Campaign Analytics",
-  "num_campaigns": 50,
+  "num_campaigns": 500,
   "mailchimp_benchmarks": {
     "welcome": {
       "open_rate": 0.686,
